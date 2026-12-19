@@ -13,7 +13,7 @@
 
 | Learning | Using | Want to try | Not a fan of |
 | :-- | :-- | :-- | :-- |
-| Python | Emacs | C | JS |
+| Python | Emacs | Rust | JS |
 | Bash | Arch + Hyprland | C++ | GNU Nano |
 | Powershell | Zellij | Lua | Ubuntu |
 | Docker | Zsh | | Windows |
